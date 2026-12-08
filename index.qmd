@@ -14,9 +14,9 @@ listing:
 
 AI models and their tools — Claude Code among them — are moving fast, and many of us are still figuring out how to use them productively in research. Practices are far from settled: shifting from chat interfaces to agents that act on our machines; managing context, permissions, and subscription limits; citing AI assistance in papers; choosing the right model for mathematics, coding, or sensitive data; and deciding what to automate versus what still needs careful human judgment.
 
-This 2026-2027 cycle accompanies the Claude Code licences offered to CREST members. It provides **short 1h30 trainings**, held in person and online, and recorded, to get started with the tool, show concrete uses and their limits, and exchange on how they change our work.
+This 2026-2027 cycle provides **short 1h30 trainings**, held in person and online, and recorded, to get started with these tools, show concrete uses and their limits, and exchange on how they change our work. Claude Code licences for CREST members are **still in progress**, and access to AI tools varies from one person to another. The cycle therefore opens on **Thursday 7 January** with a session on where things stand: who has access to what, which open alternatives can be used today, and live demos. The following sessions will be adapted in light of this first one.
 
-Organizers: Nicolas Brosse, Émilien Schultz. Questions and ideas: [Discussions](https://github.com/orgs/crest-science/discussions).
+Organizers: Émilien Schultz, Nicolas Brosse, Tristan Duchenne, Jonathan Garson, Florian Grosset-Touba. Questions and ideas: [Discussions](https://github.com/orgs/crest-science/discussions).
 
 ## Upcoming trainings
 

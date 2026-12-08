@@ -1,8 +1,8 @@
 # crest-science.github.io
 
-Source of **<https://crest-science.github.io>** — website of the **AI in Research @ CREST — 2026-2027 cycle**: short trainings (1h30), in person and by videoconference, and recorded, for CREST members on using AI tools — Claude Code — in research.
+Source of **<https://crest-science.github.io>** — website of the **AI in Research @ CREST — 2026-2027 cycle**: short trainings (1h30), in person and by videoconference, and recorded, for CREST members on using AI tools — Claude Code among them — in research.
 
-Organizers: Nicolas Brosse, Émilien Schultz.
+Organizers: Émilien Schultz, Nicolas Brosse, Tristan Duchenne, Jonathan Garson, Florian Grosset-Touba.
 Questions and ideas: [Discussions](https://github.com/orgs/crest-science/discussions).
 
 ## Where things go

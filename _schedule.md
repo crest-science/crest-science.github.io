@@ -5,7 +5,7 @@ Trainings take place in person and online, and are recorded. The programme and d
 
 ### Session 0 — Models, harnesses and live demos
 
-**Thursday 14 January, 14:00–15:30** · Palaiseau, Room 3001, and online · Nicolas Brosse, Émilien Schultz
+**Thursday 14 January, 14:00–15:30** · Palaiseau, Room 3001, and online
 
 We explain the difference between a *model* (the language model that generates text) and a *harness* (the program that lets it act on your computer: read files, run code, chain tasks — e.g. Claude Code, Codex, OpenCode), and why this difference opens the door to a diversity of tools, including open-weights models. Live demos then show what different harnesses can do today, each on a different research task, before later sessions go deeper. We end with an open discussion of current practices, informed by a short survey sent before the session, and of needs for the rest of the cycle.
 

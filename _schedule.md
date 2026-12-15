@@ -3,13 +3,13 @@
 
 Trainings take place in person and online, and are recorded. The programme and dates of the sessions after Session 0 will be set in light of that first session, depending on the tools each participant has access to.
 
-### Session 0 — AI tools at CREST: access, alternatives, demos
+### Session 0 — Models, harnesses and live demos
 
-**Thursday 7 January, 14:00–15:30** · Nicolas Brosse, Émilien Schultz
+**Thursday 14 January, 14:00–15:30** · Palaiseau, Room 3001, and online · Nicolas Brosse, Émilien Schultz
 
-Where do we stand, and what can we do today? We start with a short update on the Claude Code licences for CREST. We then explain the difference between a *model* (the language model that generates text) and a *harness* (the program that lets it act on your machine: read files, run code, chain tasks — e.g. Claude Code, Codex, OpenCode), and why this difference opens the door to alternatives, including open-weights models. We review who has access to what at CREST, based on a short survey sent before the session, and how to choose a tool: quality, cost, data confidentiality, openness. Live demos: the same data-analysis task run with OpenCode and an open-weights model, then with Claude Code, and compared side by side. We end with an open discussion of current practices and needs for the rest of the cycle.
+We explain the difference between a *model* (the language model that generates text) and a *harness* (the program that lets it act on your computer: read files, run code, chain tasks — e.g. Claude Code, Codex, OpenCode), and why this difference opens the door to a diversity of tools, including open-weights models. Live demos then show what different harnesses can do today, each on a different research task, before later sessions go deeper. We end with an open discussion of current practices, informed by a short survey sent before the session, and of needs for the rest of the cycle.
 
-*For everyone, no prior experience or coding needed. Demo materials, to try at home with any agent: [crest-science/materials](https://github.com/crest-science/materials/tree/main/2027-01-07-session-0).*
+*For everyone, no prior experience or coding needed.*
 
 *The sessions below are proposals, to be discussed after Session 0: their content and dates will depend on the tools each participant has access to.*
 

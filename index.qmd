@@ -16,7 +16,7 @@ AI models and their tools — Claude Code among them — are moving fast, and ma
 
 This 2026-2027 cycle provides **short 1h30 trainings**, held in person and online, and recorded, to get started with these tools, show concrete uses and their limits, and exchange on how they change our work. Access to AI tools varies from one person to another, so the cycle opens on **Thursday 14 January** with a session on the difference between models and harnesses, the diversity of harnesses available today, and live demos. The following sessions will be adapted in light of this first one.
 
-Organizers: Émilien Schultz, Nicolas Brosse, Tristan Duchenne, Jonathan Garson, Florian Grosset-Touba. Questions and ideas: [Discussions](https://github.com/orgs/crest-science/discussions).
+Organizers: Nicolas Brosse, Tristan Duchenne, Jonathan Garson, Florian Grosset-Touba, Émilien Schultz. Questions and ideas: [Discussions](https://github.com/orgs/crest-science/discussions).
 
 ## Upcoming trainings
 

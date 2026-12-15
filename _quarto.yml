@@ -3,7 +3,7 @@ project:
   output-dir: _site
 
 website:
-  title: "AI in Research @ CREST"
+  title: "GenAI@CREST"
   description: "Trainings, key references and contributions on using AI in research, from CREST."
   site-url: https://crest-science.github.io
   repo-url: https://github.com/crest-science/crest-science.github.io
